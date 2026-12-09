@@ -367,7 +367,7 @@ label: Herbs and seeds
 #define VAR_STYLE_HERB_SEED color = "#aa32cf51"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bb229f41"; showLootBeam = false; icon = CurrentItem();
 /*@ define:input:az_supply_colors
 type: style
-label: Secondary herbs
+label: Herblore secondaries
 */
 #define VAR_STYLE_HERB_SECONDARY color = "#bb2b97f0"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bb2b97f0"; showLootBeam = false; icon = CurrentItem();
 /*@ define:input:az_supply_colors
@@ -380,11 +380,6 @@ type: style
 label: Transparent items 1
 */
 #define VAR_STYLE_TRANS_GOLD color = "#b5ffdd33"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bbD59F00"; showLootBeam = false; icon = CurrentItem();
-/*@ define:input:az_supply_colors
-type: style
-label: Transparent items 2
-*/
-#define VAR_STYLE_TRANS_BLACK color = "#99000000"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#99000000"; showLootBeam = false;
 /*@ define:input:az_supply_colors
 type: style
 label: Stackable rune items
@@ -432,13 +427,10 @@ label: Bones
 #define VAR_STYLE_BONES color = "#bbffffff"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bbeeeeee"; showLootBeam = false;
 
 // Shared rule helpers
-#define COLOR2(_fg) textColor = _fg; borderColor = _fg;
 #define COLOR3(_fg, _bg) textColor = _fg; borderColor = _fg; backgroundColor = _bg;
 #define HIDE_1(_name) if (name:_name && quantity:<2) { hidden = true; menuTextColor = "bb888888"; }
 #define DARK_BG(_name, _color) if (name:_name) { color = _color; backgroundColor = DARK; }
 #define TEXT_HIGHLIGHT(_name, _color) if (name:_name) { color = _color; textAccent = 2; textAccentColor = DARK; icon = CurrentItem();}
-#define POT_HIGHLIGHT(_name, _color) if (name:_name) { color = _color; textAccent = 2; showDespawn = true }
-#define SUPPLY_HIGHLIGHT(_name, _color) if (name:_name) { color = _color; textAccent = 2; }
 
 // Unique drop styles
 #define UNIQUE_S_TIER(_name ) if (name:_name) { \
@@ -547,9 +539,6 @@ label: Bones
     VAR_STYLE_TRANS_GOLD \
 }
 
-#define TRANS_BLACK { \
-    VAR_STYLE_TRANS_BLACK \
-}
 
 // Single-item highlight styles
 #define HI_RED { \
@@ -611,15 +600,10 @@ label: Bones
 
 
 // Named-item and default tier helpers
-#define DEFAULT_STYLE { color = RED; textAccent = 2; menuTextColor = "bb888888"; }
 
-#define VALUE_S_TIER (_name) if (name:_name) S_TIER
 #define VALUE_A_TIER (_name) if (name:_name) A_TIER
-#define VALUE_B_TIER (_name) if (name:_name) B_TIER
-#define VALUE_C_TIER (_name) if (name:_name) C_TIER
 #define VALUE_D_TIER (_name) if (name:_name) D_TIER
 #define VALUE_E_TIER (_name) if (name:_name) E_TIER
-#define VALUE_F_TIER (_name) if (name:_name) F_TIER
 
 // Clue scroll drop rules
 if (name:"* (beginner)") CLUE_BEGINNER
