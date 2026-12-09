@@ -352,11 +352,6 @@ label: Rune alch items
 #define VAR_STYLE_RUNE_ALCH color = "#bb2b97f0"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bb2b97f0"; showLootBeam = false; icon = Sprite(41, 0);
 /*@ define:input:az_supply_colors
 type: style
-label: Natural runes
-*/
-#define VAR_STYLE_RUNE_NA color = "#bb2b97f0"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bb2b97f0"; showLootBeam = false; icon = CurrentItem();
-/*@ define:input:az_supply_colors
-type: style
 label: Adamant alch items
 */
 #define VAR_STYLE_ADDY_ALCH color = "#aa32cf51"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bb229f41"; showLootBeam = false; icon = Sprite(41, 0);
@@ -390,6 +385,11 @@ type: style
 label: Transparent items 2
 */
 #define VAR_STYLE_TRANS_BLACK color = "#99000000"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#99000000"; showLootBeam = false;
+/*@ define:input:az_supply_colors
+type: style
+label: Stackable rune items
+*/
+#define VAR_STYLE_RUNE_NA color = "#bb2b97f0"; textAccent = 2; textAccentColor = "#99000000"; menuTextColor = "#bb2b97f0"; showLootBeam = false; icon = CurrentItem();
 /*@ define:module:az_single_colors
 name: Single-item colors
 subtitle: Single-item highlight styles
