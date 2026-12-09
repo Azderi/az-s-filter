@@ -6,7 +6,7 @@ The filter is built around naturally appearing ground-items, meaning it will not
 
 Value tiers should almost never trigger since every unique on the clog have been defined to use the unique sound. Don't worry about gooning sound.
 
-12/08/2025
+14/07/2025
 https://github.com/Azderi/az-s-filter/archive/refs/heads/main.zip";
 }
 
@@ -15,11 +15,12 @@ https://github.com/Azderi/az-s-filter/archive/refs/heads/main.zip";
 //ToB+ToA
 #define CONST_TAKEABLE(_) (accountType:0 || !ownership:2)
 #define VAR_OWNERSHIP_IGNORE ["Dawnbringer"]
+if (name:"Water container" && ownership:2) HI_PURPLE
 
 if (!CONST_TAKEABLE(0) && VAR_OWNERSHIP_HIDEOTHER && !name:VAR_OWNERSHIP_IGNORE) {
   hidden = true;
 }
-if (name:"Water container" && ownership:2) HI_PURPLE
+
 
 //Food
 if (id:385) TRANS_GOLD //shark
@@ -30,8 +31,10 @@ if (name:"* pizza") TRANS_GOLD
 if (id:7218) TRANS_GOLD
 if (id:3144) TRANS_GOLD
 if (name:"* potato") F_TIER
+if (name:"Dull ancient medal") F_TIER
+if (name:"Stymphike tartare") F_TIER
 if (name:"Psykk bat*") F_TIER
-
+if (name:"Gryphon feather") F_TIER
 
 
 // CoX
@@ -69,6 +72,7 @@ if (name:"* arrow" && quantity:<3 && value:<3000) HIDDEN
 if (name:"* bolt" && quantity:<3 && value:<3000) HIDDEN
 if (name:"* dart" && quantity:<3 && value:<3000) HIDDEN
 if (name:"Rune arrow" && quantity:<10) HIDDEN
+UNIQUE_A_TIER("Uncut onyx")
 if (name:"Uncut *" && quantity:<2) HIDDEN		//F_TIER -> HIDDEN to hide single gem drops
 if (name:"Uncut *") F_TIER
 if (name:"Pure essence" && quantity:<500) HIDDEN
@@ -94,7 +98,14 @@ if (name:"Ensouled troll head") HI_BLUE
 if (name:"Ensouled giant head") HI_BLUE
 if (name:"Ensouled elf head") HI_BLUE
 if (name:"Ensouled*") HI_GREEN
-
+//bmr
+UNIQUE_M_TIER("Letvek")
+if (name:"Leechfin") D_TIER
+if (name:"Blood sac") HI_GREEN
+if (name:"Stymphike feather") HI_BLUE
+if (name:"Orikalkum gravel") SEED_RARE
+if (name:"Venator fang") HI_PURPLE
+if (name:"Venator tooth") HI_PURPLE
 //bars
 if (name:"Adamantite bar" && quantity:<3) HIDDEN
 if (name:"Mithril bar" && quantity:<3) HIDDEN
@@ -108,10 +119,12 @@ if (name:"* battlestaff") ADDY_ALCH
 if (name:"Adamant *" && havalue:>1000 && quantity:<10) ADDY_ALCH
 if (name:"Rune *" && havalue:>1000 && quantity:<10) RUNE_ALCH
 if (name:"Rune *" && quantity:>10) RUNE_NA
+if (name:"Tarnished *") ADDY_ALCH
 if (name:"Mithril *" && havalue:>1000 && quantity:<10) MITH_ALCH
 if (name:"Rune *") HIDDEN
 
 //herblore + seeds
+UNIQUE_C_TIER("Huasca seed")
 if (name:"Grimy*") HERB
 if (name:"Wine of zamorak") HERB_SECONDARY
 if (name:"Potato cactus" && quantity:>1) HERB_SECONDARY
@@ -125,12 +138,12 @@ if (name:"Ranarr seed") SEED_RARE
 if (name:"Snape grass seed") SEED_RARE
 if (name:"Spirit seed") SEED_RARE
 if (name:"Snapdragon seed") SEED_RARE
+if (name:"Torstol seed") SEED_RARE
 if (name:"* seed") SEED
 if (name:"Snapdragon") HERB
 
 //misc
 if (name:"Ancient brew*") F_TIER
-if (name:"Black *") HIDDEN
 if (name:"Curry") HIDDEN
 if (name:"Vampyre dust") HIDDEN
 if (name:"Burnt bones") HIDDEN
@@ -179,7 +192,7 @@ TEXT_HIGHLIGHT("Tokkul", "bb636363")
 #define COLOR2(_fg) textColor = _fg; borderColor = _fg;
 #define COLOR3(_fg, _bg) textColor = _fg; borderColor = _fg; backgroundColor = _bg;
 #define HIDE_1(_name) if (name:_name && quantity:<2) { hidden = true; menuTextColor = "bb888888"; }
-#define DARK_BG(_name, _color) if (name:_name) { color = _color; borderColor = _color; backgroundColor = DARK; }
+#define DARK_BG(_name, _color) if (name:_name) { color = _color; backgroundColor = DARK; }
 #define TEXT_HIGHLIGHT(_name, _color) if (name:_name) { color = _color; textAccent = 2; textAccentColor = DARK; icon = CurrentItem();}
 #define POT_HIGHLIGHT(_name, _color) if (name:_name) { color = _color; textAccent = 2; showDespawn = true }
 #define SUPPLY_HIGHLIGHT(_name, _color) if (name:_name) { color = _color; textAccent = 2; }
@@ -558,7 +571,6 @@ if (name:"* (master)") CLUE_MASTER
 
 
 // Misc Uniques
-UNIQUE_A_TIER("Uncut onyx")
 UNIQUE_A_TIER("Onyx")
 UNIQUE_A_TIER("*champion scroll")
 UNIQUE_S_TIER("Blood shard")
@@ -628,6 +640,7 @@ UNIQUE_C_TIER("Granite ring")
 UNIQUE_C_TIER("Granite hammer")
 UNIQUE_A_TIER("Black tourmaline core")
 
+
 UNIQUE_S_TIER("Dragon hunter wand")
 UNIQUE_S_TIER("Tome of earth (empty)")
 UNIQUE_A_TIER("Hueycoatl hide")
@@ -677,6 +690,8 @@ UNIQUE_A_TIER("Fire element staff crown")
 //Sarachnis
 UNIQUE_C_TIER("Sarachnis cudgel")
 UNIQUE_C_TIER("Giant egg sac*")
+UNIQUE_B_TIER("Pristine spider silk")
+
 
 UNIQUE_S_TIER("Smoke battlestaff")
 UNIQUE_A_TIER("Occult necklace")
@@ -720,7 +735,7 @@ UNIQUE_M_TIER("Magic longbow (u)")
 
 // Slayer Uniques
 
-UNIQUE_C_TIER("Alchemist's signet")
+UNIQUE_B_TIER("Alchemist's signet")
 UNIQUE_C_TIER("Broken antler")
 UNIQUE_A_TIER("Antler guard")	
 UNIQUE_C_TIER("Ancient page")
@@ -778,6 +793,16 @@ UNIQUE_S_TIER("Dragon metal slice")
 UNIQUE_S_TIER("Dragon full helm")
 UNIQUE_B_TIER("Xeric's talisman (inert)")
 UNIQUE_C_TIER("Sulphur blades")
+UNIQUE_A_TIER("Dragon metal sheet")
+UNIQUE_A_TIER("Horn of plenty (empty)")
+UNIQUE_B_TIER("Earthbound tecpatl")
+UNIQUE_B_TIER("Belle's folly (tarnished)")
+UNIQUE_A_TIER("Jar of feathers")
+
+//Maggot king
+UNIQUE_S_TIER("Elder venator fang")
+UNIQUE_S_TIER("Crimson kisten")
+
 
 //Yama
 UNIQUE_S_TIER("Oathplate helm")
@@ -821,6 +846,8 @@ UNIQUE_A_TIER("Noxious blade")
 
 // Hydra
 UNIQUE_B_TIER("Hydra's eye")
+UNIQUE_B_TIER("Dragon thrownaxe")
+UNIQUE_B_TIER("Dragon knife")
 UNIQUE_B_TIER("Hydra's fang")
 UNIQUE_B_TIER("Hydra's heart")
 UNIQUE_B_TIER("Hydra tail")
