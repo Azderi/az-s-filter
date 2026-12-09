@@ -235,6 +235,197 @@ label: Hide below value (500 gp)
 #define TGOLD "b5ffdd33"
 #define TRANS "00ffffff"
 
+/*@ define:module:az_unique_colors
+name: Unique drop colors
+subtitle: Unique drop highlight styles
+description: Colors for unique drops by tier. Each style sets text, border, background, loot beam and menu colors.
+*/
+/*@ define:input:az_unique_colors
+type: style
+label: Unique S tier (red)
+*/
+#define VAR_STYLE_UNIQUE_S textColor="#ffff0000"; borderColor="#ffff0000"; backgroundColor="#99000000"; textAccent=2; lootBeamColor="#ffff0000"; menuTextColor="#ffff0000"
+/*@ define:input:az_unique_colors
+type: style
+label: Unique A tier (purple)
+*/
+#define VAR_STYLE_UNIQUE_A textColor="#bbFF33AA"; borderColor="#bbFF33AA"; backgroundColor="#99000000"; textAccent=2; lootBeamColor="#bbFF33AA"; menuTextColor="#bbFF33AA"
+/*@ define:input:az_unique_colors
+type: style
+label: Unique B tier (orange)
+*/
+#define VAR_STYLE_UNIQUE_B textColor="#bbF05A23"; borderColor="#bbF05A23"; backgroundColor="#99000000"; textAccent=2; lootBeamColor="#bbF05A23"; menuTextColor="#bbF05A23"
+/*@ define:input:az_unique_colors
+type: style
+label: Unique C tier (blue)
+*/
+#define VAR_STYLE_UNIQUE_C textColor="#bb2b97f0"; borderColor="#bb2b97f0"; backgroundColor="#99000000"; textAccent=2; lootBeamColor="#bb2b97f0"; menuTextColor="#bb2b97f0"
+/*@ define:input:az_unique_colors
+type: style
+label: Unique M tier (yellow)
+*/
+#define VAR_STYLE_UNIQUE_M textColor="#ffffff00"; borderColor="#ffffff00"; backgroundColor="#99000000"; textAccent=2; lootBeamColor="#ffffff00"; menuTextColor="#ffffff00"
+/*@ define:module:az_value_colors
+name: Value tier colors
+subtitle: Value-based highlight styles
+description: Colors for items shown by value tier (S to F).
+*/
+/*@ define:input:az_value_colors
+type: style
+label: S tier
+*/
+#define VAR_STYLE_VALUE_S color="#ffff0000"; textAccent=2; lootBeamColor="#ffff0000"; menuTextColor="#ffff0000"
+/*@ define:input:az_value_colors
+type: style
+label: A tier
+*/
+#define VAR_STYLE_VALUE_A color="#bbFF33AA"; textAccent=2; lootBeamColor="#bbFF33AA"; menuTextColor="#bbFF33AA"
+/*@ define:input:az_value_colors
+type: style
+label: B tier
+*/
+#define VAR_STYLE_VALUE_B color="#bbF05A23"; textAccent=2; lootBeamColor="#bbF05A23"; menuTextColor="#bbF05A23"
+/*@ define:input:az_value_colors
+type: style
+label: C tier
+*/
+#define VAR_STYLE_VALUE_C color="#bb2b97f0"; textAccent=2; lootBeamColor="#bb2b97f0"; menuTextColor="#bb2b97f0"; textAccentColor="#99000000"
+/*@ define:input:az_value_colors
+type: style
+label: D tier
+*/
+#define VAR_STYLE_VALUE_D color="#bb33DD33"; textAccent=2; menuTextColor="#bb33DD33"; textAccentColor="#99000000"
+/*@ define:input:az_value_colors
+type: style
+label: E tier
+*/
+#define VAR_STYLE_VALUE_E color="#bbBEB287"; textAccent=2; textAccentColor="#99000000"
+/*@ define:input:az_value_colors
+type: style
+label: F tier (scuffed)
+*/
+#define VAR_STYLE_VALUE_F color="#99888888"; textAccent=2; textAccentColor="#00000000"
+/*@ define:module:az_clue_colors
+name: Clue scroll colors
+subtitle: Clue scroll highlight styles
+description: Colors for clue scroll drops by difficulty.
+*/
+/*@ define:input:az_clue_colors
+type: style
+label: Master clue
+*/
+#define VAR_STYLE_CLUE_MASTER textColor="#bb9B3026"; borderColor="#bb9B3026"; backgroundColor="#99000000"; textAccent=3; menuTextColor="#bb9B3026"; lootBeamColor="#ffffffff"
+/*@ define:input:az_clue_colors
+type: style
+label: Elite clue
+*/
+#define VAR_STYLE_CLUE_ELITE textColor="#bbBDA518"; borderColor="#bbBDA518"; backgroundColor="#99000000"; textAccent=3; menuTextColor="#bbBDA518"; lootBeamColor="#ffffffff"
+/*@ define:input:az_clue_colors
+type: style
+label: Hard clue
+*/
+#define VAR_STYLE_CLUE_HARD textColor="#bb833798"; borderColor="#bb833798"; backgroundColor="#99000000"; textAccent=3; menuTextColor="#bb833798"; lootBeamColor="#ffffffff"
+/*@ define:input:az_clue_colors
+type: style
+label: Medium clue
+*/
+#define VAR_STYLE_CLUE_MEDIUM textColor="#bb569699"; borderColor="#bb569699"; backgroundColor="#99000000"; textAccent=3; menuTextColor="#bb569699"; lootBeamColor="#ffffffff"
+/*@ define:input:az_clue_colors
+type: style
+label: Easy clue
+*/
+#define VAR_STYLE_CLUE_EASY textColor="#bb09600D"; borderColor="#bb09600D"; backgroundColor="#99000000"; textAccent=3; menuTextColor="#bb09600D"; lootBeamColor="#ffffffff"
+/*@ define:input:az_clue_colors
+type: style
+label: Beginner clue
+*/
+#define VAR_STYLE_CLUE_BEGINNER textColor="#bb09600D"; borderColor="#bb09600D"; backgroundColor="#99000000"; textAccent=3; menuTextColor="#bb09600D"; lootBeamColor="#ffffffff"
+/*@ define:module:az_supply_colors
+name: Supply and alchemy colors
+subtitle: Supplies, resources and alchemy styles
+description: Colors for runes, herbs, seeds, bars and other supplies.
+*/
+/*@ define:input:az_supply_colors
+type: style
+label: Runes (alch and natural)
+*/
+#define VAR_STYLE_RUNE color="#bb2b97f0"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb2b97f0"
+/*@ define:input:az_supply_colors
+type: style
+label: Adamant alch items
+*/
+#define VAR_STYLE_ADDY_ALCH color="#aa32cf51"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb229f41"
+/*@ define:input:az_supply_colors
+type: style
+label: Mithril alch items
+*/
+#define VAR_STYLE_MITH_ALCH color="#bb444499"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb444499"
+/*@ define:input:az_supply_colors
+type: style
+label: Herbs and seeds
+*/
+#define VAR_STYLE_HERB_SEED color="#aa32cf51"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb229f41"
+/*@ define:input:az_supply_colors
+type: style
+label: Secondary herbs
+*/
+#define VAR_STYLE_HERB_SECONDARY color="#bb2b97f0"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb2b97f0"
+/*@ define:input:az_supply_colors
+type: style
+label: Rare seeds
+*/
+#define VAR_STYLE_SEED_RARE color="#aa32cf51"; textAccent=2; lootBeamColor="#aa32cf51"; textAccentColor="#99000000"; menuTextColor="#bb229f41"
+/*@ define:input:az_supply_colors
+type: style
+label: Gold transparent items
+*/
+#define VAR_STYLE_TRANS_GOLD color="#b5ffdd33"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bbD59F00"
+/*@ define:input:az_supply_colors
+type: style
+label: Black transparent items
+*/
+#define VAR_STYLE_TRANS_BLACK color="#99000000"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#99000000"
+/*@ define:module:az_single_colors
+name: Single-item colors
+subtitle: Single-item highlight styles
+description: Colors for single-item highlight rules.
+*/
+/*@ define:input:az_single_colors
+type: style
+label: Red highlight
+*/
+#define VAR_STYLE_HI_RED color="#ffff0000"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#ffff0000"
+/*@ define:input:az_single_colors
+type: style
+label: Blue highlight
+*/
+#define VAR_STYLE_HI_BLUE color="#bb2b97f0"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb2b97f0"
+/*@ define:input:az_single_colors
+type: style
+label: Green highlight
+*/
+#define VAR_STYLE_HI_GREEN color="#bb33DD33"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb33DD33"
+/*@ define:input:az_single_colors
+type: style
+label: Purple highlight
+*/
+#define VAR_STYLE_HI_PURPLE color="#bbFF33AA"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bbFF33AA"
+/*@ define:input:az_single_colors
+type: style
+label: Black highlight
+*/
+#define VAR_STYLE_HI_BLACK color="#bb414141"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bb414141"
+/*@ define:input:az_single_colors
+type: style
+label: Gold outline item
+*/
+#define VAR_STYLE_OUT_GOLD color="#bbD59F00"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bbD59F00"
+/*@ define:input:az_single_colors
+type: style
+label: Bones
+*/
+#define VAR_STYLE_BONES color="#bbffffff"; textAccent=2; textAccentColor="#99000000"; menuTextColor="#bbeeeeee"
+
 // Shared rule helpers
 #define COLOR2(_fg) textColor = _fg; borderColor = _fg;
 #define COLOR3(_fg, _bg) textColor = _fg; borderColor = _fg; backgroundColor = _bg;
@@ -246,14 +437,11 @@ label: Hide below value (500 gp)
 
 // Unique drop styles
 #define UNIQUE_S_TIER(_name ) if (name:_name) { \
-    COLOR3(RED, DARK) \
-    textAccent = 2; \
+    VAR_STYLE_UNIQUE_S; \
     showLootBeam = true; \
     fontType = 1; \
-	lootBeamColor = RED; \
-	menuTextColor = RED; \
-	sound = "Az_legendary_unique.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_legendary_unique.wav"; \
+    icon = CurrentItem(); \
 }
 
 #define UNIQUE_S_TIER_GREEN(_name ) if (name:_name) { \
@@ -280,31 +468,22 @@ label: Hide below value (500 gp)
 
 
 #define UNIQUE_A_TIER(_name ) if (name:_name) { \
-    COLOR3(PURPLE, DARK) \
-    textAccent = 2; \
+    VAR_STYLE_UNIQUE_A; \
     showLootBeam = true; \
-    lootBeamColor = PURPLE; \
-	menuTextColor = PURPLE; \
-	sound = "Az_epic_unique.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_epic_unique.wav"; \
+    icon = CurrentItem(); \
 }
-#define UNIQUE_B_TIER(_name) if (name:_name) { \
-    COLOR3(ORANGE, DARK) \
-    textAccent = 2; \
+#define UNIQUE_B_TIER(_name ) if (name:_name) { \
+    VAR_STYLE_UNIQUE_B; \
     showLootBeam = true; \
-    lootBeamColor = ORANGE; \
-    menuTextColor = ORANGE; \
-	sound = "Az_rare_unique.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_rare_unique.wav"; \
+    icon = CurrentItem(); \
 }
-#define UNIQUE_C_TIER(_name) if (name:_name) { \
-    COLOR3(BLUE, DARK)  \
-    textAccent = 2; \
+#define UNIQUE_C_TIER(_name ) if (name:_name) { \
+    VAR_STYLE_UNIQUE_C; \
     showLootBeam = false; \
-	lootBeamColor = BLUE; \
-	menuTextColor = BLUE; \
-	sound = "Az_uncommon_unique.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_uncommon_unique.wav"; \
+    icon = CurrentItem(); \
 }
 
 #define RARE_CUSTOM(_name, _color, _backgroundColor) if (name:_name) { \
@@ -313,225 +492,149 @@ label: Hide below value (500 gp)
 }
 
 #define UNIQUE_M_TIER(_name ) if (name:_name) { \
-    COLOR3(YELLOW, DARK) \
-    textAccent = 2; \
+    VAR_STYLE_UNIQUE_M; \
     showLootBeam = true; \
     fontType = 1; \
-	lootBeamColor = YELLOW; \
-	menuTextColor = YELLOW; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 // Value tier styles
 #define S_TIER { \
-    color = RED; \
-    textAccent = 2; \
+    VAR_STYLE_VALUE_S; \
     showLootBeam = true; \
     fontType = 1; \
-	lootBeamColor = RED; \
-	menuTextColor = RED; \
-	sound = "Az_legendary.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_legendary.wav"; \
+    icon = CurrentItem(); \
 }
 #define A_TIER { \
-    color = PURPLE; \
-    textAccent = 2; \
+    VAR_STYLE_VALUE_A; \
     showLootBeam = true; \
-    lootBeamColor = PURPLE; \
-	menuTextColor = PURPLE; \
-	sound = "Az_epic.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_epic.wav"; \
+    icon = CurrentItem(); \
 }
 #define B_TIER { \
-    color = ORANGE; \
-    textAccent = 2; \
+    VAR_STYLE_VALUE_B; \
     showLootBeam = true; \
-    lootBeamColor = ORANGE; \
-    menuTextColor = ORANGE; \
-	sound = "Az_rare.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_rare.wav"; \
+    icon = CurrentItem(); \
 }
 #define C_TIER { \
-    color = BLUE; \
-	textAccent = 2; \
-    menuTextColor = BLUE; \
-	lootBeamColor = BLUE; \
+    VAR_STYLE_VALUE_C; \
     showLootBeam = true; \
-	textAccentColor = "99000000"; \
-	sound = "Az_uncommon.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_uncommon.wav"; \
+    icon = CurrentItem(); \
 }
 #define D_TIER { \
-textAccent = 2; \
-    color = GREEN; \
+    VAR_STYLE_VALUE_D; \
     showLootBeam = false; \
-	menuTextColor = GREEN; \
-	textAccentColor = "99000000"; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 #define E_TIER { \
-    color = KHAKI; \
-    textAccent = 2; \
+    VAR_STYLE_VALUE_E; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
 }
 #define F_TIER { \
-    color = SCUFFED; \
-    textAccent = 2; \
+    VAR_STYLE_VALUE_F; \
     showLootBeam = false; \
-	textAccentColor = "00000000"; \
 }
 
 // Supplies, resources, and alchemy styles
 #define RUNE_ALCH { \
-    color = TRUNE; \
-    textAccent = 2; \
+    VAR_STYLE_RUNE; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = TRUNE; \
-	icon = Sprite(41, 0); \
+    icon = Sprite(41, 0); \
 }
 
 #define RUNE_NA { \
-    color = TRUNE; \
-    textAccent = 2; \
+    VAR_STYLE_RUNE; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = TRUNE; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 #define ADDY_ALCH { \
-    color = TADDY; \
-    textAccent = 2; \
+    VAR_STYLE_ADDY_ALCH; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = ADDY; \
-	icon = Sprite(41, 0); \
+    icon = Sprite(41, 0); \
 }
 
 #define MITH_ALCH { \
-    color = "bb444499"; \
-    textAccent = 2; \
+    VAR_STYLE_MITH_ALCH; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = "bb444499"; \
-	icon = Sprite(41, 0); \
+    icon = Sprite(41, 0); \
 }
 
 #define SEED { \
-    color = TADDY; \
-    textAccent = 2; \
+    VAR_STYLE_HERB_SEED; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = ADDY; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 #define HERB { \
-    color = TADDY; \
-    textAccent = 2; \
+    VAR_STYLE_HERB_SEED; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = ADDY; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 #define HERB_SECONDARY { \
-    color = TRUNE; \
-    textAccent = 2; \
+    VAR_STYLE_HERB_SECONDARY; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = TRUNE; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 #define SEED_RARE { \
-    color = TADDY; \
-    textAccent = 2; \
-    showLootBeam = false; \
-	lootBeamColor = TADDY; \
-	textAccentColor = "99000000"; \
-	showLootBeam = true; \
-	menuTextColor = ADDY; \
-	icon = CurrentItem(); \
-	sound = "Az_uncommon.wav"; \
+    VAR_STYLE_SEED_RARE; \
+    showLootBeam = true; \
+    icon = CurrentItem(); \
+    sound = "Az_uncommon.wav"; \
 }
 
 #define TRANS_GOLD { \
-    color = TGOLD; \
-    textAccent = 2; \
-	textAccentColor = "99000000"; \
+    VAR_STYLE_TRANS_GOLD; \
     showLootBeam = false; \
-	menuTextColor = GOLD; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 #define TRANS_BLACK { \
-    color = DARK; \
-    textAccent = 2; \
+    VAR_STYLE_TRANS_BLACK; \
     showLootBeam = false; \
-	textAccentColor = "99000000"; \
-	menuTextColor = DARK; \
 }
 
 // Single-item highlight styles
 #define HI_RED { \
-    color = RED; \
-    textAccent = 2; \
+    VAR_STYLE_HI_RED; \
     showLootBeam = false; \
-	menuTextColor = RED; \
-	textAccentColor = "99000000"; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 #define HI_BLUE { \
-    color = BLUE; \
-    textAccent = 2; \
+    VAR_STYLE_HI_BLUE; \
     showLootBeam = false; \
-	menuTextColor = BLUE; \
-	textAccentColor = "99000000"; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 #define HI_GREEN { \
-    color = GREEN; \
-    textAccent = 2; \
+    VAR_STYLE_HI_GREEN; \
     showLootBeam = false; \
-	menuTextColor = GREEN; \
-	textAccentColor = "99000000"; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 #define HI_PURPLE { \
-    color = PURPLE; \
-    textAccent = 2; \
+    VAR_STYLE_HI_PURPLE; \
     showLootBeam = false; \
-	menuTextColor = PURPLE; \
-	textAccentColor = "99000000"; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 #define HI_BLACK { \
-    color = "bb414141"; \
-    textAccent = 2; \
+    VAR_STYLE_HI_BLACK; \
     showLootBeam = false; \
-	menuTextColor = "bb414141"; \
-	textAccentColor = "99000000"; \
-	icon = CurrentItem(); \
+    icon = CurrentItem(); \
 }
 
 #define OUT_GOLD { \
-    color = GOLD; \
-    textAccent = 2; \
+    VAR_STYLE_OUT_GOLD; \
     showLootBeam = true; \
-	menuTextColor = GOLD; \
-	textAccentColor = "99000000"; \
 }
 
 #define BONES { \
-    color = "bbffffff"; \
-    textAccent = 2; \
+    VAR_STYLE_BONES; \
     showLootBeam = false; \
-	menuTextColor = "bbeeeeee"; \
-	textAccentColor = "99000000"; \
 }
 
 #define HIDDEN { \
@@ -544,62 +647,44 @@ textAccent = 2; \
 
 // Clue style helper macros
 #define CLUE_MASTER { \
-    COLOR3("bb9B3026", DARK) \
-    textAccent = 3; \
+    VAR_STYLE_CLUE_MASTER; \
     showLootBeam = true; \
-	menuTextColor = "bb9B3026"; \
-	lootBeamColor = WHITE; \
-	sound = "Az_clue.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_clue.wav"; \
+    icon = CurrentItem(); \
 }
 
 #define CLUE_ELITE { \
-    COLOR3("bbBDA518", DARK) \
-    textAccent = 3; \
+    VAR_STYLE_CLUE_ELITE; \
     showLootBeam = true; \
-	menuTextColor = "bbBDA518"; \
-	lootBeamColor = WHITE; \
-	sound = "Az_clue.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_clue.wav"; \
+    icon = CurrentItem(); \
 }
 
 #define CLUE_HARD { \
-    COLOR3("bb833798", DARK) \
-    textAccent = 3; \
+    VAR_STYLE_CLUE_HARD; \
     showLootBeam = true; \
-	menuTextColor = "bb833798"; \
-	lootBeamColor = WHITE; \
-	sound = "Az_clue.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_clue.wav"; \
+    icon = CurrentItem(); \
 }
 
 #define CLUE_MEDIUM { \
-    COLOR3("bb569699", DARK) \
-    textAccent = 3; \
+    VAR_STYLE_CLUE_MEDIUM; \
     showLootBeam = true; \
-	menuTextColor = "bb569699"; \
-	lootBeamColor = WHITE; \
-	sound = "Az_clue.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_clue.wav"; \
+    icon = CurrentItem(); \
 }
 #define CLUE_EASY { \
-    COLOR3(DARK_GREEN, DARK) \
-    textAccent = 3; \
+    VAR_STYLE_CLUE_EASY; \
     showLootBeam = true; \
-	menuTextColor = DARK_GREEN; \
-	lootBeamColor = WHITE; \
-	sound = "Az_clue.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_clue.wav"; \
+    icon = CurrentItem(); \
 }
 
 #define CLUE_BEGINNER { \
-    COLOR3(DARK_GREEN, DARK) \
-    textAccent = 3; \
+    VAR_STYLE_CLUE_BEGINNER; \
     showLootBeam = true; \
-	menuTextColor = DARK_GREEN; \
-	lootBeamColor = WHITE; \
-	sound = "Az_clue.wav"; \
-	icon = CurrentItem(); \
+    sound = "Az_clue.wav"; \
+    icon = CurrentItem(); \
 }
 
 
